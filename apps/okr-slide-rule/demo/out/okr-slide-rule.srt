@@ -1,0 +1,99 @@
+1
+00:00:03,202 --> 00:00:06,010
+Every winter workshop keeps a brass slide rule
+
+2
+00:00:06,010 --> 00:00:08,512
+on the bench so measurements stay honest.
+
+3
+00:00:09,496 --> 00:00:12,918
+Slide Rule brings that same precision to quarterly OKRs,
+
+4
+00:00:12,918 --> 00:00:16,646
+anchored to weekly check-ins instead of week-thirteen memory.
+
+5
+00:00:17,451 --> 00:00:21,448
+Each objective is a boxwood stock bank, and each key
+
+6
+00:00:21,448 --> 00:00:25,291
+result is a sliding tongue with ten vernier beads.
+
+7
+00:00:26,096 --> 00:00:32,586
+The vertical glass hairline marks expected linear pace for week seven of thirteen.
+
+8
+00:00:33,390 --> 00:00:37,014
+Switching to the Confidence lens highlights optimism gaps
+
+9
+00:00:37,014 --> 00:00:40,320
+where high confidence disagrees with projected pace.
+
+10
+00:00:41,121 --> 00:00:44,716
+Selecting the flagged item in Today focuses the exact tongue
+
+11
+00:00:44,716 --> 00:00:48,311
+whose confidence is nine against a forty percent projection.
+
+12
+00:00:49,117 --> 00:00:52,526
+The list view exposes the same beads, scores,
+
+13
+00:00:52,526 --> 00:00:55,707
+and optimism flags in an accessible table.
+
+14
+00:00:56,513 --> 00:01:00,301
+In Bead work, teams draft objectives and key results
+
+15
+00:01:00,301 --> 00:01:03,433
+with a live preview of score and lit beads.
+
+16
+00:01:04,243 --> 00:01:08,434
+From week three onward, targets are frozen for owners; only the
+
+17
+00:01:08,434 --> 00:01:13,223
+quarter lead can unfreeze a target with a twenty-character audit reason.
+
+18
+00:01:14,029 --> 00:01:16,805
+Weekly slide puts all of an owner’s wires in
+
+19
+00:01:16,805 --> 00:01:20,149
+one sheet so every Friday check-in takes two minutes.
+
+20
+00:01:20,959 --> 00:01:24,519
+At quarter close, Counting house applies separate bars: zero
+
+21
+00:01:24,519 --> 00:01:28,019
+point seven for aspirational, one point zero for committed.
+
+22
+00:01:28,830 --> 00:01:32,421
+Team calibration verdicts flag sandbagging above zero point
+
+23
+00:01:32,421 --> 00:01:35,830
+eight five and wishful commitments below eighty percent.
+
+24
+00:01:36,636 --> 00:01:39,742
+Frame check compares this quarter against the last
+
+25
+00:01:39,742 --> 00:01:42,786
+closed quarter so calibration improves over time.
